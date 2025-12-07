@@ -1,0 +1,82 @@
+.hourly-forecast-container {
+    background-color: var(--box-color);
+    border-radius: 16px;
+    padding: 20px 0;
+    margin: 30px 0;
+    overflow: hidden;
+}
+
+.hourly-scroll {
+    display: flex;
+    overflow-x: auto;
+    padding: 0 20px;
+    gap: 0;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    position: relative;
+}
+
+.hourly-scroll::-webkit-scrollbar {
+    display: none;
+}
+
+.hourly-line-svg {
+    position: absolute;
+    top: 0;
+    left: 20px;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.hourly-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 70px;
+    flex-shrink: 0;
+    position: relative;
+    z-index: 2;
+}
+
+.hourly-time {
+    font-size: 0.85rem;
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.hourly-icon {
+    width: 36px;
+    height: 36px;
+    margin-bottom: 8px;
+}
+
+.hourly-icon .weather-icon-svg {
+    width: 36px;
+    height: 36px;
+}
+
+.hourly-temp {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--text-color);
+    margin-bottom: 16px;
+}
+
+.hourly-chart-area {
+    width: 100%;
+    height: 50px;
+    margin-bottom: 16px;
+}
+
+.hourly-precip {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    font-size: 0.8rem;
+    color: #888;
+}
+
+.precip-icon {
+    font-size: 0.75rem;
+    color: #3399CC;
+}

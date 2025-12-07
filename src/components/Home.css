@@ -1,0 +1,73 @@
+.home-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.search-section {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 60px;
+    position: relative;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.search-input {
+    width: 100%;
+    padding: 16px 24px;
+    font-size: 1.2rem;
+    border: none;
+    background-color: var(--box-color);
+    border-radius: 50px;
+    color: var(--text-color);
+    font-family: 'Inter Tight', sans-serif;
+    outline: none;
+}
+
+.search-input::placeholder {
+    color: #999;
+}
+
+.search-results {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #fff;
+    border-radius: 16px;
+    margin-top: 10px;
+    z-index: 10;
+    overflow: hidden;
+    /* Add a subtle shadow just for dropdown visibility against white bg if needed, 
+     but user said NO shadow. 
+     Use a different bg color or outline using the box color. 
+  */
+    background-color: var(--box-color);
+    padding: 10px;
+}
+
+.search-result-item {
+    padding: 12px 20px;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background-color 0.2s;
+}
+
+.search-result-item:hover {
+    background-color: #ddd;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.section-title {
+    font-size: 2rem;
+    font-weight: 300;
+    margin-bottom: 30px;
+    color: var(--text-color);
+}
